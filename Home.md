@@ -1,4 +1,4 @@
-Stationary Bike Generator is a project created by Alex Onkst, Hiep Le, and Will Dausman for ECE387 - Embedded System class.
+Stationary Bike Generator is a project created by Alex Onkst, Hiep Le, and Will Dausman for ECE387 - Embedded System class. This wiki is divided into 6 sections in chronological order. Click on any section to explore!
 
 0. [Ideology](https://github.com/willydaus/StationaryBikeGenerator/wiki/0.-Ideology)
 1. [Preliminary Plan](https://github.com/willydaus/StationaryBikeGenerator/wiki/1.-Preliminary-Plan)

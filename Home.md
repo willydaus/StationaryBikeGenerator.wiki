@@ -6,3 +6,5 @@ Stationary Bike Generator is a project created by Alex Onkst, Hiep Le, and Will 
 3. [Challenges](https://github.com/willydaus/StationaryBikeGenerator/wiki/3.-Challenges)
 4. [Final Design](https://github.com/willydaus/StationaryBikeGenerator/wiki/4.-Final-Design)
 5. [Final Results](https://github.com/willydaus/StationaryBikeGenerator/wiki/5.-Final-Results)
+
+[INSERT DEMO VIDEOS HERE]

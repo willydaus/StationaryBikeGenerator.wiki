@@ -9,15 +9,25 @@ An app that can be used to record data, connected to the generator via Bluetooth
 **PRELIMINARY PLAN**
 This project will be composed of 4 stages, each with sections that can be completed by each member:
 Collecting parts - parts can be bought, borrowed, or already owned. A list will be put together and the all team members will seek out parts.
-Prototyping - a prototype can be made on a breadboard, testing for functionality and feasibility.	
+
+Prototyping - a prototype can be made on a breadboard, testing for functionality and feasibility.
+	
 Hardware design - Connecting everything from microcontroller to generator together on breadboard.
+
 Software design - Arduino/ESP8266 programming.
+
 App design - Android/ios app programming.
+
 Final product - The final product is constructed based on the prototype.
+
 Hardware design - Soldering everything from microcontroller to generator together on pcb.
+
 Software design - Arduino/ESP8266 programming.
+
 App design - Android/ios app programming.
+
 Testing & modifications - the product will be thoroughly tested and modified as necessary.
+
 Does it work as intended? If not, what’s wrong?
 Does it provide enough power? If not, why? If too much, how can it be more efficient?
 Does the app work as intended? If not, how can it be fixed?
